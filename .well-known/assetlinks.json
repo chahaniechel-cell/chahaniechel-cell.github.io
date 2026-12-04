@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.chahaniechel.gosiwon",
+        "sha256_cert_fingerprints": ["F0:75:06:D0:B7:A1:A1:F7:40:78:72:4B:71:8B:8E:F0:A5:22:43:78:DC:A8:59:81:A6:A7:C9:D9:61:4B:9D:C9"]
+      }
+    }]
